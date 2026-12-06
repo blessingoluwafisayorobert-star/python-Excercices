@@ -1,0 +1,21 @@
+
+v1 = float(15)
+v2 = int(15.0)
+v3 = int("1513")
+v4 = str(True)
+v5 = int(10 / 2)
+v6 = float(10 // 2)
+
+print("V1 =", v1, type(v1))
+print("V2 =", v2, type(v2))
+print("V3 =", v3, type(v3))
+print("V4 =", v4, type(v4))
+print("V5 =", v5, type(v5))
+print("V6 =", v6, type(v6))
+
+print("V1 =", v1,(v1))
+print("V2 =", v2,(v2))
+print("V3 =", v3,(v3))
+print("V4 =", v4,(v4))
+print("V5 =", v5,(v5))
+print("V6 =", v6,(v6))

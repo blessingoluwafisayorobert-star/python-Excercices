@@ -1,0 +1,5 @@
+print(type(15))
+print(type(15.0))
+print(type("15"))
+print(type(10/2))
+print(type(10//2))
